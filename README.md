@@ -18,7 +18,7 @@ sitecopy is a tool that facilitates personal website backup and network data col
 
 Python版本: 3.7
 
-安装依赖库: `pip3 install -r requirements.txt`
+安装依赖库: `python3 -m pip install -r requirements.txt  --break-system-packages`
 
 - 复制单个页面
 
